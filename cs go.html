@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CS2 Skinovi</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #0f172a;
+      color: #e5e7eb;
+    }
+    header {
+      background: linear-gradient(135deg, #020617, #111827);
+      padding: 24px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 32px;
+      color: #22c55e;
+    }
+    header p {
+      margin-top: 8px;
+      color: #9ca3af;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+      background: #020617;
+      padding: 12px;
+    }
+    nav a {
+      color: #e5e7eb;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      color: #22c55e;
+    }
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 24px;
+    }
+    .skins {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: #020617;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.4);
+      transition: transform 0.2s ease;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+    }
+    .card img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+      background: #111827;
+    }
+    .card .info {
+      padding: 14px;
+    }
+    .card h3 {
+      margin: 0 0 6px 0;
+      font-size: 18px;
+    }
+    .price {
+      color: #22c55e;
+      font-weight: bold;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #020617;
+      color: #6b7280;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>CS2 Skinovi</h1>
+    <p>Pregled popularnih skinova i cijena</p>
+  </header>
+
+  <nav>
+    <a href="#">Početna</a>
+    <a href="#">AK-47</a>
+    <a href="#">AWP</a>
+    <a href="#">Noževi</a>
+  </nav>
+
+  <div class="container">
+    <h2>Popularni skinovi</h2>
+    <div class="skins">
+      <div class="card">
+        <img src="https://via.placeholder.com/400x300?text=AK-47+Redline" alt="AK-47 Redline" />
+        <div class="info">
+          <h3>AK-47 | Redline</h3>
+          <div class="price">$15.00</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://via.placeholder.com/400x300?text=AWP+Asiimov" alt="AWP Asiimov" />
+        <div class="info">
+          <h3>AWP | Asiimov</h3>
+          <div class="price">$85.00</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://via.placeholder.com/400x300?text=Glock-18+Fade" alt="Glock Fade" />
+        <div class="info">
+          <h3>Glock-18 | Fade</h3>
+          <div class="price">$300.00</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://via.placeholder.com/400x300?text=Karambit+Doppler" alt="Karambit Doppler" />
+        <div class="info">
+          <h3>Karambit | Doppler</h3>
+          <div class="price">$950.00</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    © 2026 CS2 Skinovi | Fan stranica (nije povezana s Valve-om)
+  </footer>
+</body>
+</html>
+
